@@ -10,8 +10,7 @@ function e(string $s): string
 {
     return htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 }
-
-
+ 
 
 function post(string $key): string
 {
@@ -25,7 +24,7 @@ $email   = '';
 $message = '';
 $errors  = [];
 
-
+//this is for if staements
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     $name    = post('name');
     $email   = post('email');
